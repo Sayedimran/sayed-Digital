@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: #050505;
+    color: white;
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+    cursor: none;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-orbitron);
+  }
+  @media (hover: none) and (pointer: coarse) {
+    body {
+      cursor: auto;
+    }
+  }
+  ::-webkit-scrollbar {
+    width: 3px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #00e5ff;
+    border-radius: 2px;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(0, 229, 255, 0.018) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 229, 255, 0.018) 1px, transparent 1px);
+    background-size: 52px 52px;
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.032);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 229, 255, 0.1);
+  }
+  .glass-hover:hover {
+    background: rgba(0, 229, 255, 0.055);
+    border-color: rgba(0, 229, 255, 0.32);
+  }
+}
