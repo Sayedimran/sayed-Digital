@@ -28,7 +28,7 @@ export function About() {
                 alt="Md. Abu Sayed — about"
                 width={640}
                 height={720}
-                sizes="(max-width: 1024px) 100vw, 45vw"
+                sizes="(max-width: 1024px) 60vw, 45vw"
                 className="h-auto w-full object-cover"
               />
               {/* Replace with actual photo: /images/about.png */}

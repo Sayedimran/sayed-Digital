@@ -51,7 +51,10 @@ export const IMAGE_URLS = {
   about: "/images/abusayed-about.jpg",
   meta:"/images/Meta-ads.jpg",
   google:"/images/Google-Ads.jpg",
-  shopify:"/images/Shopify.jpg"
+  shopify:"/images/Shopify.jpg",
+  GA4:"/images/GA4.png",
+  website:"/images/website.jpg",
+  graphic:"/images/graphics.jpg"
 
   
 } as const;
@@ -89,7 +92,7 @@ export const SERVICES: ServiceItem[] = [
   {
     title: "GTM & GA4 Tracking",
     icon: "fa-solid fa-tags",
-    photo: IMAGE_URLS.about,
+    photo: IMAGE_URLS.GA4,
     description:
       "End-to-end measurement: Google Tag Manager containers, GA4 events, ecommerce data layers, and QA so leadership sees trustworthy funnel data.",
     tags: ["GTM", "GA4", "Data Layer", "QA"],
@@ -97,18 +100,18 @@ export const SERVICES: ServiceItem[] = [
   {
     title: "Website Design & SEO",
     icon: "fa-solid fa-globe",
-    photo: IMAGE_URLS.hero,
+    photo: IMAGE_URLS.website,
     description:
       "Fast, clear sites with on-page SEO, schema where it matters, and content structure that supports both users and search visibility.",
     tags: ["On-Page SEO", "UX", "Speed", "Schema"],
   },
   {
-    title: "Performance Reporting",
+    title: "Graphics Design & Reporting",
     icon: "fa-solid fa-chart-line",
-    photo: IMAGE_URLS.about,
+    photo: IMAGE_URLS.graphic,
     description:
       "Executive-ready dashboards and weekly insights: spend, CPA, ROAS, and funnel drop-offs—so every decision is backed by numbers.",
-    tags: ["Dashboards", "Insights", "ROAS", "CPA"],
+    tags: ["poster Design ", "Thumbnail", "Insights","Dashboard" , "ROAS", "CPA" ],
   },
 ];
 
