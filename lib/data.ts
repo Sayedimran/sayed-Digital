@@ -17,7 +17,7 @@ export const PERSON = {
   whatsappLink: "https://wa.me/8801916685363",
   facebook: "https://facebook.com/AfranSayed497",
   linkedin: "https://linkedin.com/in/md-abu-sayed-ab208537a",
-  github: "https://github.com",
+  github: "https://github.com/Sayedimran",
   heroDescription:
     "I build high-converting ad campaigns and modern digital experiences that help businesses grow faster, reach more customers, and dominate their market online.",
 } as const;
